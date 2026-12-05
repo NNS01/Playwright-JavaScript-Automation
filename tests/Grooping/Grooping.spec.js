@@ -12,7 +12,7 @@ test("TEST - 2", async ({page})=>{
 })
 })
 
-test.describe.only("Group - 2", async()=>{
+test.describe("Group - 2", async()=>{
 test("TEST - 3", async ({page})=>{
     console.log("TEST - 3");
 })
