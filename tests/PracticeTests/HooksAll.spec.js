@@ -38,8 +38,8 @@ test("Fill Inputboxes", async()=>{
 
 test.afterAll(async ()=>{
     // // await page.getByRole('button', {Name: 'student', exact: true}).click();
-    await page.locator("//*[text()='student']").click();
     // // await page.getByRole('button', {Name: 'Log Out'}).click();
-    await page.locator("//*[text()=' Log out']").click();
+      await page.getByRole('button', { name: 'student' }).click();
+      await page.getByRole('button', { name: 'Log Out' }).click();
     await page.waitForSelector("//*[@data-testid='pw-header-login']");
 })

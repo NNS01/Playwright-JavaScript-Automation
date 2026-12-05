@@ -8,6 +8,6 @@ test('test', async ({ page }) => {
   await page.getByRole('textbox', { name: 'Password' }).fill('admin123');
   await page.getByRole('textbox', { name: 'Password' }).press('Tab');
   await page.getByRole('button', { name: 'Login' }).click();
-  await page.locator('span').filter({ hasText: 'manda user' }).click();
+  await page.locator('.oxd-userdropdown-tab').click();
   await page.getByRole('menuitem', { name: 'Logout' }).click();
 });
