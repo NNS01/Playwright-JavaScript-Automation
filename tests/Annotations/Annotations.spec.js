@@ -12,6 +12,7 @@ test.fixme("Test-3 fixme", async ()=>{
     console.log("Test -1 fixme Annotation")
 })
 
-test.fail("Test-4 fail", async ()=>{
-    console.log("Test -1 fail Annotation")
-})
+test.fail("Test-4 fail", async () => {
+  console.log("Test -1 fail Annotation");
+   expect(1).toBe(2);
+});
