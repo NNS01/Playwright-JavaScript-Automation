@@ -1,6 +1,6 @@
 const{test, expect} =require('@playwright/test');
 
-test.only("Test-1 Only", async ()=>{
+test("Test-1 Only", async ()=>{
     console.log("Test -1 Only Annotation")
 })
 
