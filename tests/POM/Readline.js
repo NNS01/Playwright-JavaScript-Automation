@@ -3,11 +3,11 @@ exports.Readline = class Readline
 {
     constructor()
     {
-        this.rl = readline.createInterface({ input: process.stdin, output: process.stdout });
     }
 
     async ReadlineMethod(determineValueType)
     {
+        this.rl = readline.createInterface({ input: process.stdin, output: process.stdout });
         let inputString = "";
         switch(determineValueType)
         {
