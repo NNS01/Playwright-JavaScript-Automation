@@ -6,14 +6,14 @@ const { Readline } = require("../../../tests/POM/Readline");
 function armstrongUsingString(number) {
     let givenNumber = parseInt(number);
     let numStr = givenNumber.toString();
-    let sumOfCubeOfDigits = 0;
+    let sumOfPowers = 0;
 
     for (let i = 0; i < numStr.length; i++) {
         let digit = parseInt(numStr[i]);
-        sumOfCubeOfDigits = sumOfCubeOfDigits + (digit * digit * digit);
+        sumOfPowers = sumOfPowers + Math.pow(digit, numStr.length);
     }
 
-    if (sumOfCubeOfDigits === givenNumber) {
+    if (sumOfPowers === givenNumber) {
         console.log(givenNumber + " is an Armstrong number");
     } 
     else {
@@ -43,7 +43,11 @@ function armstrongUsingMath(number) {
 // Main execution function
 async function run() {
     let number = await new Readline().ReadlineMethod("number");
-    
+
+    if (!Number.isFinite(number)) {
+        throw new Error("Please enter a finite number");
+    }
+
     armstrongUsingString(number);
     armstrongUsingMath(number);
 }

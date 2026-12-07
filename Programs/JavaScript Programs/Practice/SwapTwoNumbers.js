@@ -17,10 +17,17 @@ async function SwapTwoNumbers()
     number2 = await readline.ReadlineMethod("number"); // 20 
     console.log("Before Swap two numbers : " + "Number 1 : " + number1 + ", Number 2:  " + number2);
     
-    number1 = number1 + number2; // 30
-    number2 = number1- number2; // 30 - 20 = 10
-    number1 = number1- number2 // 30 - 10 = 20
-    console.log("After Swap two numbers without using 3rd variable: " + "Number 1 : " + number1 + ", Number 2: " + number2);
+    if (Number.isSafeInteger(number1) && Number.isSafeInteger(number2) && Number.isSafeInteger(number1 + number2)) {
+        number1 = number1 + number2;
+        number2 = number1 - number2;
+        number1 = number1 - number2;
+        console.log("After Swap two numbers without using 3rd variable: " + "Number 1 : " + number1 + ", Number 2: " + number2);
+    } else {
+        let number3 = number1;
+        number1 = number2;
+        number2 = number3;
+        console.log("After Swap two numbers using 3rd variable: " + "Number 1 : " + number1 + ", Number 2: " + number2);
+    }
 }
 
 SwapTwoNumbers();
