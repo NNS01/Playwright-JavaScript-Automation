@@ -13,3 +13,8 @@ console.log("updated User ", employee.user);
 console.log(Object.keys(employee));
 console.log(Object.values(employee));
 console.log(Object.entries(employee))
+
+let json = JSON.stringify(employee);
+console.log("Object to JSON Converssion", json);
+
+console.log("JSON To Object Converssion", JSON.parse(json));
